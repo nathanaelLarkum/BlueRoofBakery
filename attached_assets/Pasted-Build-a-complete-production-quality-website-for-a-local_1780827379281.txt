@@ -1,0 +1,347 @@
+Build a complete production-quality website for a local artisan bakery called “Blue Roof Bakery”.
+
+TECH STACK (MANDATORY)
+
+* Next.js 15+ App Router
+* TypeScript
+* Tailwind CSS v4
+* shadcn/ui
+* Framer Motion (subtle animations only)
+* Lucide React
+* next-themes
+* Netlify deployment compatibility
+* Netlify Forms
+* ESLint
+* Prettier
+* Responsive-first architecture
+* Accessibility-first architecture
+
+GENERAL GOALS
+
+* Elegant artisan bakery aesthetic
+* Clean and premium
+* No large hero photography
+* Minimal visual clutter
+* Strong typography
+* Fast performance
+* Fully responsive mobile → desktop
+* Mobile-first interactions (NO hover-only interactions)
+
+PROJECT SETUP
+Create:
+app/
+components/
+components/ui/
+components/layout/
+components/selection/
+components/accessibility/
+lib/
+types/
+public/
+public/logos/
+public/placeholders/
+styles/
+
+Install and configure all required dependencies.
+
+THEME SYSTEM
+
+Create ALL colours as CSS variables inside global.css.
+
+Use naming convention:
+
+–light1
+–light2
+–dark1
+–dark2
+–primary
+–primary-hover
+–accent
+–accent-hover
+–text
+–contrast1
+–contrast2
+–contrast-accent
+
+Tailwind should consume ONLY variables.
+
+Example usage:
+bg-light1
+dark:bg-dark1
+hover:bg-lighth1
+contrast:bg-contrast1
+
+Create:
+light mode
+dark mode
+high contrast mode
+
+Persist selection locally.
+
+COLOURS
+
+Light:
+#F7F9FC
+#E8EEF5
+#294B7A
+#3B5D90
+#C9A24D
+#D8B463
+#1D2430
+
+Dark:
+#10141C
+#1A2230
+#6C95D9
+#88ACE8
+#DDB55A
+#E8C97C
+#EDF1F8
+
+High Contrast:
+Black
+White
+Gold
+
+TYPOGRAPHY
+
+Load fonts:
+
+Headings:
+Cormorant Garamond
+
+Body:
+Inter
+
+Highlight:
+Fraunces
+
+Expose fonts as CSS variables.
+
+Apply globally.
+
+LOGOS
+
+Use these exact assets:
+
+Desktop:
+public/logos/brbfull-light.png
+public/logos/brbfull-dark.png
+
+Mobile:
+public/logos/brb-light.png
+public/logos/brb-dark.png
+
+Favicon:
+app/icon.png
+
+Behaviour:
+Desktop navbar:
+show full logo.
+
+Mobile:
+show compact logo.
+
+Swap automatically for dark/light themes.
+
+SITE STRUCTURE
+
+/
+
+Hero:
+NO large image.
+
+Display:
+Logo
+Tagline:
+“Fresh village baking. Sold on trust.”
+
+Buttons:
+Our Selection
+Find Our Stands
+
+Add subtle bakery-themed animations:
+floating wheat
+gentle steam
+small loaf illustration
+slow motion only
+
+Sections:
+About
+Why Blue Roof
+Accessibility
+Footer
+
+Pages:
+
+/our-selection
+/about
+/locations
+/accessibility
+/contact
+
+OUR SELECTION PAGE
+
+Replace traditional “menu”.
+
+Display responsive cards.
+
+Desktop:
+grid.
+
+Mobile:
+stack.
+
+Populate with placeholder stock images.
+
+Use legally reusable placeholder images.
+
+Categories:
+Bread
+Cookies
+Brownies
+Cupcakes
+Cinnamon Rolls
+Seasonal Specials
+
+Card behaviour:
+
+Desktop:
+hover →
+show:
+name
+short description
+price
+
+Mobile:
+tap →
+same interaction
+
+Click opens modal.
+
+Modal contains:
+
+Image carousel
+Title
+Description
+Price
+Ingredients
+Storage instructions
+Allergens
+Transparency section
+
+Transparency section:
+
+Production cost
+Packaging cost
+Operating cost
+Price
+
+Use placeholder copy.
+
+Add image arrows.
+
+No page refresh.
+
+ACCESSIBILITY PAGE
+
+Create full accessibility system:
+
+Theme toggle
+High contrast mode
+Reduced motion
+Keyboard navigation
+Visible focus states
+Skip links
+WCAG conscious spacing
+Large tap targets
+Semantic HTML
+Accessible labels
+
+LOCATIONS PAGE
+
+Display:
+
+Stand One
+Outside the Bakehouse
+
+Stand Two
+Village Centre
+
+Placeholder maps.
+
+Simple cards.
+
+CONTACT PAGE
+
+Netlify Forms.
+
+Two forms:
+
+Ask a Question
+
+Fields:
+Name
+Email
+Question
+
+Request an Order
+
+Fields:
+Name
+Email
+Phone
+Date
+Event Type
+Number of Guests
+Message
+
+Success states.
+
+Validation.
+
+ABOUT PAGE
+
+Sections:
+
+About Bruna
+How We Bake
+Food Standards
+Our Story
+
+Use placeholder text.
+
+IMAGE HANDLING
+
+Create reusable image component.
+
+Lazy load.
+
+Blur placeholders.
+
+Optimise.
+
+ANIMATION
+
+Very subtle.
+
+No excessive motion.
+
+Only:
+fade
+float
+gentle transitions
+
+QUALITY
+
+Strict TypeScript.
+
+No TODO comments.
+
+No dead code.
+
+Build successfully.
+
+Generate README with setup and deployment instructions.
+
+Generate realistic placeholder content throughout.
