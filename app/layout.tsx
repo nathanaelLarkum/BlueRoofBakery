@@ -27,8 +27,8 @@ const fraunces = Fraunces({
 export const metadata: Metadata = {
   title: "Blue Roof Bakery — Fresh Village Baking",
   description:
-    "Artisan baked goods made with care in a small village bakehouse. Sourdough, seasonal pastries, cinnamon rolls, and more — found at local stands every weekend.",
-  keywords: ["artisan bakery", "sourdough", "village bakery", "handmade bread", "pastries"],
+    "Artisan baked goods made with care in a small village barracks. Sourdough, seasonal pastries, cinnamon rolls, and more — found at local stands every weekend.",
+  keywords: ["artisan bakery", "sourdough", "village bakery", "home made bread", "pastries"],
 };
 
 export default function RootLayout({

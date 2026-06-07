@@ -7,6 +7,8 @@ import { Menu, X } from "lucide-react";
 import { useTheme } from "next-themes";
 import { cn } from "@/lib/utils";
 import ThemeToggle from "@/components/accessibility/ThemeToggle";
+import Logo from "@/components/logo";
+
 
 const NAV_LINKS = [
   { href: "/our-selection", label: "Our Selection" },
@@ -14,6 +16,7 @@ const NAV_LINKS = [
   { href: "/locations", label: "Locations" },
   { href: "/accessibility", label: "Accessibility" },
   { href: "/contact", label: "Contact" },
+  { href: "/food-safety", label: "Food Safety" },
 ];
 
 export default function Navbar() {
@@ -40,13 +43,8 @@ export default function Navbar() {
           className="flex items-center shrink-0"
           onClick={() => setOpen(false)}
         >
-          <span
-            className="font-heading text-xl sm:text-2xl font-semibold tracking-wide"
-            style={{ color: "var(--primary)" }}
-          >
-            Blue Roof Bakery
-          </span>
-        </Link>
+          <Logo />
+</Link>
 
         <div className="hidden md:flex items-center gap-6">
           {NAV_LINKS.map((link) => (

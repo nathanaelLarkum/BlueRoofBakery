@@ -2,9 +2,17 @@
 
 import { motion } from "framer-motion";
 import { useReducedMotion } from "framer-motion";
+import { Wheat, Clock, Home, Heart } from "lucide-react";
 
 export default function AboutSection() {
   const reduce = useReducedMotion();
+
+  const features = [
+    { Icon: Wheat, label: "Stoneground flour" },
+    { Icon: Clock, label: "Long fermentation" },
+    { Icon: Home, label: "Village kitchen" },
+    { Icon: Heart, label: "Made with care" },
+  ];
 
   return (
     <section
@@ -32,7 +40,7 @@ export default function AboutSection() {
             has grown into something small but real.
           </p>
           <p className="font-body text-base leading-relaxed" style={{ color: "var(--muted)" }}>
-            Every item is made from scratch in a small village kitchen. No industrial equipment, no preservatives,
+            Every item is made from scratch in a small village. No industrial equipment, no preservatives,
             no compromises. Just flour, time, and a genuine care for what ends up on your table.
           </p>
         </motion.div>
@@ -45,22 +53,26 @@ export default function AboutSection() {
           className="grid grid-cols-2 gap-4"
           aria-hidden="true"
         >
-          {[
-            { emoji: "🌾", label: "Stoneground flour" },
-            { emoji: "🕐", label: "Long fermentation" },
-            { emoji: "🏡", label: "Village kitchen" },
-            { emoji: "❤️", label: "Made with care" },
-          ].map(({ emoji, label }) => (
-            <div
+          {features.map(({ Icon, label }, index) => (
+            <motion.div
               key={label}
-              className="rounded-xl p-5 flex flex-col items-center text-center gap-2"
+              initial={reduce ? {} : { opacity: 0, y: 8 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5, delay: 0.2 + index * 0.05 }}
+              className="rounded-xl p-5 flex flex-col items-center text-center gap-3 transition-all duration-200 hover:shadow-md"
               style={{ backgroundColor: "var(--bg)", border: "1px solid var(--border)" }}
             >
-              <span className="text-3xl">{emoji}</span>
+              <div
+                className="p-3 rounded-lg"
+                style={{ backgroundColor: "var(--bg2)" }}
+              >
+                <Icon size={24} style={{ color: "var(--primary)" }} />
+              </div>
               <span className="font-body text-xs font-medium" style={{ color: "var(--muted)" }}>
                 {label}
               </span>
-            </div>
+            </motion.div>
           ))}
         </motion.div>
       </div>

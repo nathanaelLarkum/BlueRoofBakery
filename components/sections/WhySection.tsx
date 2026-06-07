@@ -2,25 +2,26 @@
 
 import { motion } from "framer-motion";
 import { useReducedMotion } from "framer-motion";
+import { Leaf, Clock, Box, Handshake } from "lucide-react";
 
 const REASONS = [
   {
-    icon: "🌿",
+    Icon: Leaf,
     title: "Real Ingredients",
     body: "Stoneground flours, local eggs, unsalted butter, sea salt. You can read every label because every ingredient is something you'd keep at home.",
   },
   {
-    icon: "🕰️",
+    Icon: Clock,
     title: "Time-Honoured Process",
     body: "Our sourdough ferments for a minimum of 18 hours. Croissants take two full days. We don't speed things up because slow baking is better baking.",
   },
   {
-    icon: "📦",
+    Icon: Box,
     title: "Radical Transparency",
     body: "Every product on our selection page shows a cost breakdown — production, packaging, operating. You deserve to know where your money goes.",
   },
   {
-    icon: "🤝",
+    Icon: Handshake,
     title: "Sold on Trust",
     body: "We sell from open stands, not locked cabinets. We price fairly and explain every ingredient. If something isn't right, we want to know.",
   },
@@ -56,17 +57,22 @@ export default function WhySection() {
         </motion.div>
 
         <div className="grid sm:grid-cols-2 gap-6">
-          {REASONS.map(({ icon, title, body }, i) => (
+          {REASONS.map(({ Icon, title, body }, i) => (
             <motion.article
               key={title}
               initial={reduce ? {} : { opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.55, delay: i * 0.1 }}
-              className="rounded-2xl p-7"
+              className="rounded-2xl p-7 transition-all duration-200 hover:shadow-md"
               style={{ backgroundColor: "var(--bg2)", border: "1px solid var(--border)" }}
             >
-              <div className="text-3xl mb-4" aria-hidden="true">{icon}</div>
+              <div
+                className="w-12 h-12 rounded-lg p-3 mb-4 flex items-center justify-center"
+                style={{ backgroundColor: "var(--bg)" }}
+              >
+                <Icon size={24} style={{ color: "var(--primary)" }} />
+              </div>
               <h3 className="font-heading text-xl font-semibold mb-2" style={{ color: "var(--fg)" }}>
                 {title}
               </h3>

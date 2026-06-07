@@ -263,10 +263,10 @@ LOCATIONS PAGE
 Display:
 
 Stand One
-Outside the Bakehouse
+Outside the Barracks
 
 Stand Two
-Village Centre
+Fox & Goose
 
 Placeholder maps.
 

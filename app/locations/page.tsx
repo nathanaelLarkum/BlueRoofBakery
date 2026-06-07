@@ -106,7 +106,7 @@ export default function LocationsPage() {
               A note about our stands
             </p>
             <p className="font-body text-sm leading-relaxed" style={{ color: "var(--muted)" }}>
-              Everything sells on a first-come, first-served basis. We typically sell out by 11am. If you'd like to guarantee a specific item, please contact us in advance to discuss a reserved order.
+              Everything sells on a first-come, first-served basis. We typically sell out by 11am. If you'd like to guarantee a specific item, please <a href="/contact" className="font-body text-sm leading-relaxed" style={{ color: "var(--accent)" }}>contact us</a> in advance to discuss a reserved order.
             </p>
           </div>
         </motion.div>

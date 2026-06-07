@@ -218,19 +218,19 @@ export const PRODUCTS: Product[] = [
 
 export const LOCATIONS: Location[] = [
   {
-    id: "bakehouse",
+    id: "The-Barracks",
     name: "Stand One",
-    subtitle: "Outside the Bakehouse",
-    address: "12 Mill Lane, Broughton, MK10 9AB",
+    subtitle: "Outside the Barracks",
+    address: "1 the barracks, Hook Road, RG29 1BT",
     hours: "Saturday & Sunday · 8:00am – 12:00pm",
-    description: "Our original stand, set up right outside the bakehouse door. Fresh from the oven every weekend morning. Come early — our sourdough and cinnamon rolls sell out fast.",
+    description: "Our original stand, set up right outside the Barracks houses. Fresh from the oven every weekend morning. Come early — our sourdough and cinnamon rolls sell out fast.",
   },
   {
-    id: "village-centre",
+    id: "Fox-&-Goose",
     name: "Stand Two",
-    subtitle: "Village Centre",
-    address: "Village Green, Broughton, MK10 9AA",
-    hours: "Saturday · 9:00am – 1:00pm",
-    description: "Find us at the heart of the village every Saturday. A great place to pick up your weekly bread and have a chat. We bring a full selection of baked goods and seasonal specials.",
+    subtitle: "Outside the Fox & Goose",
+    address: "Fox & Goose, Hook Road, RG29 1BY",
+    hours: "Saturday & Sunday · 8:00am – 12:00pm",
+    description: "Find us outside the fox and goose on weekends. We bring a full selection of baked goods and seasonal specials.",
   },
 ];

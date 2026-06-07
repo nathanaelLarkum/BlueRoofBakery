@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { MapPin, Clock } from "lucide-react";
 
+import Logo from "@/components/logo";
+
 export default function Footer() {
   return (
     <footer
@@ -10,9 +12,13 @@ export default function Footer() {
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 py-12 grid grid-cols-1 sm:grid-cols-3 gap-10">
         <div>
-          <p className="font-heading text-2xl font-semibold mb-3" style={{ color: "var(--primary)" }}>
-            Blue Roof Bakery
-          </p>
+          <Link
+          href="/"
+          aria-label="Blue Roof Bakery — home"
+          className="flex items-center shrink-0"
+        >
+          <Logo />
+        </Link>
           <p className="font-body text-sm leading-relaxed" style={{ color: "var(--muted)" }}>
             Fresh village baking. Sold on trust.
           </p>
@@ -28,11 +34,11 @@ export default function Footer() {
           <ul className="space-y-3 font-body text-sm" style={{ color: "var(--muted)" }}>
             <li className="flex gap-2">
               <MapPin size={16} className="shrink-0 mt-0.5" style={{ color: "var(--accent)" }} />
-              <span>Outside the Bakehouse — Sat &amp; Sun, 8am–12pm</span>
+              <span>Outside the Barracks — Sat &amp; Sun, 8am–12pm</span>
             </li>
             <li className="flex gap-2">
               <MapPin size={16} className="shrink-0 mt-0.5" style={{ color: "var(--accent)" }} />
-              <span>Village Centre — Saturday, 9am–1pm</span>
+              <span>Outside the Fox & Goose — Sat &amp; Sun, 8am–12pm</span>
             </li>
             <li className="flex gap-2">
               <Clock size={16} className="shrink-0 mt-0.5" style={{ color: "var(--accent)" }} />
@@ -52,6 +58,7 @@ export default function Footer() {
               { href: "/locations", label: "Locations" },
               { href: "/accessibility", label: "Accessibility" },
               { href: "/contact", label: "Contact" },
+              { href: "/food-safety", label: "Food Safety" },
             ].map((link) => (
               <li key={link.href}>
                 <Link
@@ -75,7 +82,7 @@ export default function Footer() {
           © {new Date().getFullYear()} Blue Roof Bakery. All rights reserved.
         </p>
         <p className="font-body text-xs" style={{ color: "var(--muted)" }}>
-          Handmade in a small village kitchen.
+          Home made in a small village.
         </p>
       </div>
     </footer>

@@ -81,10 +81,10 @@ export default function AboutPage() {
 
         <Section id="our-story" title="Our Story" delay={0.2}>
           <p>
-            The name 'Blue Roof' comes from the bakehouse itself — a small outbuilding in the garden with a faded blue corrugated iron roof that Bruna uses for prep. It's become something of a symbol for the whole enterprise: small, slightly imperfect, and entirely genuine.
+            The name 'Blue Roof' comes from the barracks itself — a small outbuilding in the garden with a faded blue corrugated iron roof that Bruna uses for prep. It's become something of a symbol for the whole enterprise: small, slightly imperfect, and entirely genuine.
           </p>
           <p>
-            The bakery launched publicly in spring 2023 with a single stand outside the house. Word spread quickly. Within three months, a second stand had been added at the village centre. There are no plans to scale into retail or wholesale — this is, and will remain, a village bakery in the truest sense.
+            The bakery launched publicly in spring 2023 with a single stand outside the house. Word spread quickly. Within three months, a second stand had been added at the Fox & Goose. There are no plans to scale into retail or wholesale — this is, and will remain, a village bakery in the truest sense.
           </p>
           <p>
             The goal has never been growth for its own sake. It's to make something beautiful and honest, and to share it with the people nearby. If you live in or near the village and you've been to the stand, you're part of the story.
